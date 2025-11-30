@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>The Data Charter</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      /* Dark gradient: black -> dark navy */
+      background: linear-gradient(145deg, #000000 0%, #020617 45%, #020b2a 100%);
+      color: #e5e7eb;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    .logo-card {
+      position: relative;
+      padding: 1.75rem 2.7rem;
+      border-radius: 999px; /* pill shape */
+      /* Subtle light gradient so it pops off the dark bg */
+      background: radial-gradient(circle at 20% 0%, #ffffff 0%, #f3f4f6 40%, #e5e7eb 100%);
+      /* Strong but soft shadow + crisp edge */
+      box-shadow:
+        0 22px 60px rgba(0, 0, 0, 0.55),
+        0 0 0 1px rgba(15, 23, 42, 0.65);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-card::before {
+      /* Soft inner sheen for a more premium feel */
+      content: "";
+      position: absolute;
+      inset: 3px;
+      border-radius: inherit;
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.85), rgba(248, 250, 252, 0.95));
+      opacity: 0.85;
+      z-index: 0;
+    }
+
+    .logo-card img,
+    .logo-card svg {
+      position: relative;
+      z-index: 1;
+      display: block;
+      height: 70px;
+      width: auto;
+    }
+
+    .tagline {
+      font-size: 0.9rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      opacity: 0.75;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="logo-card">
+      <img src="logo.svg" alt="The Data Charter logo" />
+    </div>
+
+    <p class="tagline">Data &amp; AI · Strategy · Governance</p>
+  </div>
+</body>
+</html>
+
